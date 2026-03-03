@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hobiler & Harita - Abdulsamet Eraslanoğlu</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Leaflet CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+</head>
+<body>
+  <header>
+    <div class="logo">AE</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Özgeçmiş</a></li>
+        <li><a href="hobilerim.html" class="active">Hobiler & Harita</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="page-title">Hobilerim</h1>
+    <p class="page-subtitle">
+      Boş zamanlarımda hem mesleki gelişimime katkı sağlayan hem de sosyal ve kültürel
+      açıdan besleyici aktivitelerle ilgileniyorum.
+    </p>
+
+    <section class="hobby-grid">
+      <article class="hobby-card">
+        <div class="hobby-card-title">Şehir keşfi & fotoğrafçılık</div>
+        <p>
+          Farklı şehirlerin sokaklarını gezip mimari dokuyu ve kent kimliğini
+          fotoğraflamayı seviyorum.
+        </p>
+      </article>
+
+      <article class="hobby-card">
+        <div class="hobby-card-title">Bisiklet & doğa yürüyüşü</div>
+        <p>
+          Özellikle göl ve orman çevresinde bisiklet sürmek ve yürüyüş yapmak,
+          hem fiziksel hem zihinsel olarak yenilenmemi sağlıyor.
+        </p>
+      </article>
+
+      <article class="hobby-card">
+        <div class="hobby-card-title">Harita üretimi & mekânsal analiz</div>
+        <p>
+          Farklı veri kaynaklarını kullanarak tematik haritalar üretmek ve
+          şehir ölçeğinde mekânsal analizler yapmak.
+        </p>
+      </article>
+
+      <article class="hobby-card">
+        <div class="hobby-card-title">Konser, sinema & tiyatro</div>
+        <p>
+          Canlı performanslar, film ve tiyatro gösterileri; farklı bakış
+          açıları kazanmamı ve sosyal olarak aktif kalmamı sağlıyor.
+        </p>
+      </article>
+
+      <article class="hobby-card">
+        <div class="hobby-card-title">Araştırma yapma & akademik okuma</div>
+        <p>
+          Akıllı şehirler, sürdürülebilirlik, veri yönetimi ve kent planlama
+          üzerine makale ve raporlar okumaktan keyif alıyorum.
+        </p>
+      </article>
+
+      <article class="hobby-card">
+        <div class="hobby-card-title">Kitap okuma</div>
+        <p>
+          Özellikle şehir sosyolojisi, kişisel gelişim ve modern dünya
+          edebiyatı türlerindeki kitaplar ilgi alanımda.
+        </p>
+      </article>
+
+      <article class="hobby-card">
+        <div class="hobby-card-title">Veri görselleştirme & Web CBS</div>
+        <p>
+          Mekânsal verilerin etkileşimli haritalar ve paneller üzerinden
+          görselleştirilmesiyle ilgili yeni araç ve kütüphaneleri denemeyi seviyorum.
+        </p>
+      </article>
+    </section>
+
+    <section class="map-container">
+      <h2 class="page-title" style="font-size: 1.2rem;">Benim İçin Önemli Şehirler Haritası</h2>
+      <p class="page-subtitle">
+        Aşağıdaki haritada yaşamımda ve mesleki yolculuğumda önemli yere sahip
+        bazı şehirleri işaretledim. İşaretçilere tıklayarak hem kısa açıklamaları
+        hem de ilgili şehre dair bir görseli görebilirsiniz.
+      </p>
+      <div id="map"></div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Abdulsamet Eraslanoğlu
+  </footer>
+
+  <!-- Leaflet JS -->
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+  </script>
+
+  <!-- Harita ayarları -->
+  <script src="map.js"></script>
+</body>
+</html>
